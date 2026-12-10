@@ -1,0 +1,113 @@
+# Felipe Ares — Portfolio 2026
+
+> Portfolio interactivo de Felipe Ares, diseñador UX/UI y desarrollador multimedial (Buenos Aires / Remoto, Worldwide). La imagen, la interfaz y el código como un mismo sistema: un sintonizador de canales filtra la obra, una escena 3D reacciona al clima real de Buenos Aires y un motor de audio generativo (Web Audio API) suena según el canal elegido. Sitio: https://portfolio-prograiv-ares.vercel.app
+
+## Perfil
+
+- **Nombre:** Felipe Ares
+- **Rol:** Diseñador UX/UI · Desarrollador multimedial
+- **Ubicación:** Buenos Aires, Argentina — trabajo remoto (Worldwide)
+- **Estado:** Disponible para proyectos y colaboraciones
+- **Universidad:** Universidad Maimónides — Licenciatura en Tecnología Multimedial (cuarto año en curso)
+- **Email:** felipearespacheco@gmail.com
+- **Teléfono:** +54 911 3420-6387
+- **WhatsApp:** https://wa.me/5491134206387
+- **LinkedIn:** https://www.linkedin.com/in/felipejarespacheco/
+
+Diseño y construyo experiencias donde la imagen, la interfaz y el código funcionan como un mismo sistema. Este portfolio no es un CV: es una experiencia que podés explorar.
+
+## Secciones del sitio
+
+- [Inicio](https://portfolio-prograiv-ares.vercel.app/#inicio): hero con escena 3D y sintonizador de canales.
+- [Manifiesto](https://portfolio-prograiv-ares.vercel.app/#manifiesto): preguntas, proceso, habilidades, trayectoria y formación.
+- [Obra](https://portfolio-prograiv-ares.vercel.app/#obra): los seis proyectos, filtrables por canal y por categoría.
+- [En vivo](https://portfolio-prograiv-ares.vercel.app/#en-vivo): clima en tiempo real de Buenos Aires vía Open-Meteo.
+- [Contacto](https://portfolio-prograiv-ares.vercel.app/#contacto): email, WhatsApp y redes.
+
+## Manifiesto
+
+La imagen, la interfaz y el código no son tres capas separadas: son tres formas de decir lo mismo.
+
+### Preguntas de trabajo
+
+1. **¿Cómo se traduce una identidad a un sistema?** Me interesa el momento en que una intuición visual se convierte en reglas que otra persona puede usar sin preguntarme nada.
+2. **¿Qué pasa cuando la interfaz propone en vez de pedir?** Diseño para que el usuario pueda decidir, equivocarse y volver. La interacción tiene que dejar huella, no solo confirmar un clic.
+3. **¿Cómo se recuerda una experiencia sin texto?** Trabajo con ritmo, color y movimiento porque son capaces de comunicar antes de que el visitante lea la primera línea.
+
+### Proceso
+
+1. **Observar:** relevar el contexto, el público y las restricciones reales antes de abrir Figma o el editor.
+2. **Traducir:** convertir una idea en un sistema: jerarquía, reglas, componentes, movimiento y estados.
+3. **Probar:** poner la pieza en manos de alguien. Si necesita explicación para funcionar, todavía no está terminada.
+
+### Canales del sintonizador
+
+El sitio se organiza como un receptor con cuatro canales que filtran la obra y cambian la escena 3D y el sonido ambiental:
+
+- **CH 00 — Todo el espectro:** todas las piezas, sin filtro. El archivo completo.
+- **CH 01 — Imagen:** 3D, materiales y movimiento. La parte visual del sistema.
+- **CH 02 — Interfaz:** producto, web y sistemas de diseño. Donde el usuario decide.
+- **CH 03 — Sistema:** archivo, proceso y experimentación. Las reglas detrás de la imagen.
+
+## Obra
+
+### FA-01 — Nintendo Switch (2023, 3D / Render)
+
+Estudio de materiales PBR sobre hard-surface. Modelo 3D de la consola con foco en materiales PBR, imperfecciones reales y una iluminación de estudio que hace legible cada terminación. Desafío: lograr que plásticos, vidrio y metal convivieran en una sola pieza sin perder lectura a tamaño de detalle; el trabajo estuvo en el roughness, no en la geometría. Aprendizaje: un render no se vuelve creíble agregando textura: se vuelve creíble cuando la luz y la imperfección cuentan la misma historia. Rol: modelado, texturizado, look-dev y render. Herramientas: Autodesk Maya, Substance Painter, Arnold.
+
+### FA-02 — Vertex Identity (2024, Branding / UI)
+
+Sistema de identidad para una startup tech. Identidad visual y kit de interfaz: marca, tipografía, color, componentes y reglas de uso en producto digital. Desafío: la marca tenía que funcionar en una landing, en un dashboard y en una presentación comercial sin convertirse en tres marcas distintas. Aprendizaje: un sistema de diseño no es una librería de componentes: es un contrato de decisiones que evita que el producto se degrade. Rol: dirección de arte, sistema de diseño y UI kit. Herramientas: Figma, Illustrator, Design tokens.
+
+### FA-03 — Kinetic Type (2023, Motion / Tipografía)
+
+Tipografía cinética para un corto animado. Secuencia de títulos donde la tipografía es acción: acelera, se corta, se reconstruye y marca el ritmo de la pieza. Desafío: sincronizar el movimiento con el audio sin que la tipografía se volviera un adorno ilegible; la dificultad fue el tempo, no el efecto. Aprendizaje: en motion, el espacio entre dos keyframes comunica más que los keyframes; el silencio también es diseño. Rol: concepto, animación y composición. Herramientas: After Effects, Cinema 4D, Illustrator.
+
+### FA-04 — Umaiverse (2021, Proyecto final / Web)
+
+Ecosistema digital interactivo. Un ecosistema narrativo que conecta escenas 3D, contenido y navegación no lineal en una sola experiencia. Desafío: sostener una narrativa sin un recorrido único, sin que el usuario se pierda o abandone; la navegación tenía que ser parte del relato. Aprendizaje: la libertad de recorrido necesita señales de orientación; sin mapa, la exploración se vuelve abandono. Rol: concepto, dirección de experiencia y desarrollo frontend. Herramientas: React, Three.js, GSAP.
+
+### FA-05 — Archivo DTP (2025, Sistemas / Editorial)
+
+Control visual para proyectos multilingües. Sistema de preparación, maquetación y control de calidad visual para entregables multilingües en un entorno de producción real. Desafío: detectar diferencias de criterio entre idiomas antes de que llegaran al cliente; el problema era el proceso, no el archivo. Aprendizaje: la calidad visual también es logística: checklist, versionado y una persona responsable de decir «esto no sale así». Rol: DTP, control de calidad y documentación de proceso. Herramientas: InDesign, Photoshop, CAT tools, Adobe Acrobat.
+
+### FA-06 — Portfolio 2026 (2026, Web / Interacción)
+
+Este portfolio, como pieza de comunicación. Un portfolio entendido como un entorno que se sintoniza: la navegación recorre canales y el clima real de Buenos Aires modifica la escena 3D en tiempo real. Desafío: migrar una escena 3D de Next.js a Astro sin perder impacto, manteniendo carga rápida, accesibilidad y estados reales de datos. Aprendizaje: Astro no pelea con el 3D: lo aísla; la isla correcta hace que el resto del sitio siga siendo HTML liviano y defendible. Rol: concepto, diseño, desarrollo frontend y documentación. Herramientas: Astro, React, Three.js, Open-Meteo.
+
+## Habilidades
+
+- **Diseño:** UX / UI, sistemas de diseño, prototipado, accesibilidad, dirección de arte, Adobe Creative Suite, Figma, Autodesk Maya.
+- **Código:** HTML / CSS, JavaScript, TypeScript, React, Astro, Three.js, Tailwind CSS, Git.
+- **Medios:** modelado 3D, materiales PBR, motion graphics, DTP editorial, video, producción de contenido.
+
+## Trayectoria
+
+- **Mercedes-Benz · Boutique House — Soporte técnico y mantenimiento web (2023 — presente).** Mantenimiento de sitios y sistemas, interacción con bases de datos y servidores, relevamiento y documentación de requerimientos funcionales.
+- **Trusted Translations — Especialista DTP · Freelance (2024 — 2025).** Maquetación para herramientas CAT, control de calidad visual y respuesta a requerimientos de project managers en proyectos multilingües.
+- **Translated — Asistente de gestión de proyectos (2023).** Seguimiento de proyectos de traducción y DTP con equipos internacionales, control de entregas y coordinación de prioridades.
+
+## Formación
+
+- **Universidad Maimónides:** Licenciatura en Tecnología Multimedial. Cuarto año en curso · Buenos Aires.
+- **Formación complementaria:** UX/UI Design con Figma; Workshop Design; Inglés — Cambridge First (B2). Certificaciones y workshops.
+
+Disponible para proyectos y colaboraciones en Buenos Aires y en cualquier parte del mundo (Remoto).
+
+## En vivo — clima en tiempo real
+
+El sitio consume la API pública de Open-Meteo (sin API key) para Buenos Aires (-34.6037, -58.3816): temperatura, sensación térmica, viento, humedad y precipitación. La escena 3D reacciona al clima real (día/noche y condición). Datos con caché de sesión de 10 minutos y estados de carga, éxito, error y vacío.
+
+## Tecnología del sitio
+
+Astro 6 con islas de React 19 (sintonizador, explorador de proyectos, escena 3D con Three.js / React Three Fiber, widget de clima y control de sonido), nanostores para el estado compartido entre islas y un motor de audio ambiental generativo con Web Audio API (sin archivos de audio: piano de fieltro sintetizado, pads, bajo y reverb por convolución; una melodía compuesta de 4 compases que se transpone por canal con glissando suave al cambiar de canal). Tipografías Syne, Space Grotesk y JetBrains Mono (Google Fonts, SIL Open Font License). Documentación del proceso en el repositorio: README.md y PROCESO.md.
+
+## Contacto
+
+Hablemos. Si tenés una idea que necesita una interfaz, una imagen o un sistema que las conecte, escribime. También estoy abierto a colaboraciones académicas y proyectos experimentales.
+
+- **Email:** felipearespacheco@gmail.com
+- **WhatsApp:** https://wa.me/5491134206387
+- **LinkedIn:** https://www.linkedin.com/in/felipejarespacheco/
+- **Teléfono:** +54 911 3420-6387
+- **Zona horaria:** GMT-3 · Español / Inglés · Universidad Maimónides, 4.º año en curso
