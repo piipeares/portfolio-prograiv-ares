@@ -148,7 +148,7 @@ export const PROJECTS: Project[] = [
     category: 'sistema',
     categoryLabel: 'Proyecto final / Web',
     year: '2021',
-    tools: ['React', 'Three.js', 'Motion'],
+    tools: ['React', 'Three.js', 'GSAP'],
     description:
       'Proyecto final de carrera: un ecosistema narrativo que conecta escenas 3D, contenido y navegación no lineal en una sola experiencia.',
     challenge:
@@ -167,7 +167,7 @@ export const PROJECTS: Project[] = [
     category: 'sistema',
     categoryLabel: 'Sistemas / Editorial',
     year: '2025',
-    tools: ['InDesign', 'Photoshop', 'CAT tools', 'QA'],
+    tools: ['InDesign', 'Photoshop', 'CAT tools', 'Adobe Acrobat'],
     description:
       'Sistema de preparación, maquetación y control de calidad visual para entregables multilingües en un entorno de producción real.',
     challenge:
@@ -186,7 +186,7 @@ export const PROJECTS: Project[] = [
     category: 'interfaz',
     categoryLabel: 'Web / Interacción',
     year: '2026',
-    tools: ['Astro', 'React islands', 'Three.js', 'Open-Meteo'],
+    tools: ['Astro', 'React', 'Three.js', 'Open-Meteo'],
     description:
       'Un portfolio entendido como un entorno que se sintoniza: la navegación recorre canales, y el clima real de Buenos Aires modifica la escena 3D en tiempo real.',
     challenge:
